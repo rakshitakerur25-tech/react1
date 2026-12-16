@@ -1,0 +1,27 @@
+export const array=[
+{
+name:"Asha",
+id:1,
+branch:"cs"
+},
+{
+name:"Akash",
+id:2,
+branch:"ec"
+},
+{
+name:"Prudvi",
+id:3,
+branch:"IS"
+},
+{
+name:"Bhoomi",
+id:4,
+branch:"CSE"
+},
+{
+name:"Hema",
+id:5,
+branch:"DS"
+}
+]
