@@ -14,6 +14,12 @@ import Array from './Array.jsx'
 import ArrayObject from './ArrayObject.jsx'
 import Arrayobject1 from './Arrayobject1.jsx'
 import Connect from './Connect.jsx'
+import ConnectInsert from './ConnectInsert.jsx'
+import Delete from './Delete.jsx'
+import Update from './Update.jsx'
+import SpreadOperator from './SpreadOperator.jsx'
+import TiltOperator from './TiltOperator.jsx'
+import PromiseKey from './PromiseKey.jsx'
 //let person1={
 //name:"murali",
 //age:28,
@@ -40,8 +46,14 @@ function App() {
   <Useform/>
   <Array/>
   <ArrayObject/>
-  <Arrayobject1/>*/}
+  <Arrayobject1/>
   <Connect/>
+<ConnectInsert/>
+  <Delete/>
+  <Update/>
+ <SpreadOperator/>
+ <TiltOperator/>*/}
+ <PromiseKey/>
     </div>
   )
 }
